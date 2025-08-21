@@ -32,7 +32,7 @@ service-discovery-demo/
 
 ## Backend Setup
 
-1. Navigate to the project root directory.
+1. Navigate to the service-discovery-demo directory.
 2. Install dependencies:
    ```
     npm install
